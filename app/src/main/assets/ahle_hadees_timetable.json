@@ -1,0 +1,5 @@
+{
+  "source": "Jamiat Ahle Hadees J&K — Srinagar Timetable",
+  "notes": "Populate 'entries' with date ('MM-dd' or 'yyyy-MM-dd') and 'HH:mm' or 'h:mm a' times. Missing dates fall back to single-shadow astronomical calculation with Settings offsets.",
+  "entries": []
+}

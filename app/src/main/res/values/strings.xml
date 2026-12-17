@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Meeqat</string>
+    <string name="notif_subtitle_default">Meeqat • Prayer Time</string>
+    <string name="notif_title_default">Fajr</string>
+    <string name="notif_body_default">It is time for prayer</string>
+    <string name="notif_time_default">05:14 AM</string>
+    <string name="widget_prayer_times_name">Meeqat Prayer Times (4×2)</string>
+    <string name="widget_celestial_name">Meeqat Moon &amp; Sun (2×2)</string>
+    <string name="widget_streak_name">Meeqat Prayer Streak (2×2)</string>
+    <string name="widget_tasbih_name">Meeqat Tasbih (4×2)</string>
+    <string name="widget_prayer_times_desc">All of today\'s timings. Tap a prayer to mark it prayed.</string>
+    <string name="widget_celestial_desc">Tonight\'s moon phase, moonrise, sunrise and sunset.</string>
+    <string name="widget_streak_desc">Your prayer streak and today\'s five prayers.</string>
+    <string name="widget_tasbih_desc">Count dhikr from the home screen: tap for +1.</string>
+</resources>

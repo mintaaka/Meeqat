@@ -1,0 +1,46 @@
+# ProGuard / R8 keep rules for kotlinx.serialization, SunCalc, Adhan, and Jsoup
+
+-keep class com.ken.meeqat.data.prayer.TimetableJsonRoot { *; }
+-keep class com.ken.meeqat.data.prayer.TimetableJsonRow { *; }
+-keep class com.ken.meeqat.data.prayer.AlAdhanApiResponse { *; }
+-keep class com.ken.meeqat.data.prayer.AlAdhanDataBlock { *; }
+-keep class com.ken.meeqat.data.prayer.AlAdhanTimingsBlock { *; }
+-keep class com.ken.meeqat.data.prayer.PersistedAlAdhanEntry { *; }
+-keep class com.ken.meeqat.data.prayer.PersistedAlAdhanCache { *; }
+-keep class com.ken.meeqat.data.tasbih.TasbihListPayload { *; }
+-keep class com.ken.meeqat.data.tasbih.TasbihPreset { *; }
+-keep class com.ken.meeqat.data.tasbih.TasbihPhase { *; }
+# OpenStreetMap Overpass response for Masjid Nearby
+-keep class com.ken.meeqat.data.masjid.OverpassResponse { *; }
+-keep class com.ken.meeqat.data.masjid.OverpassElement { *; }
+-keep class com.ken.meeqat.data.masjid.OverpassCenter { *; }
+# Photon (komoot) and Nominatim backup for Masjid Nearby
+-keep class com.ken.meeqat.data.masjid.PhotonResponse { *; }
+-keep class com.ken.meeqat.data.masjid.PhotonFeature { *; }
+-keep class com.ken.meeqat.data.masjid.PhotonProperties { *; }
+-keep class com.ken.meeqat.data.masjid.PhotonGeometry { *; }
+-keep class com.ken.meeqat.data.masjid.NominatimPlace { *; }
+
+# Classes that libraries create by reflection through a no-argument constructor. Their own
+# rules ("-keep class * extends X", no members) were written for R8's compatibility mode; the
+# full mode used by `optimization { enable = true }` does not keep that constructor implicitly,
+# so without these the release app crashed at start (WorkManager's Room database could not be
+# instantiated) and widget buttons could not run their actions.
+# - Room 2.2 (through WorkManager 2.7, which Glance widgets use) builds WorkDatabase_Impl.
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+# - WorkManager builds input mergers and workers by class name.
+-keep class * extends androidx.work.InputMerger { <init>(); }
+-keep class * extends androidx.work.ListenableWorker {
+    public <init>(android.content.Context, androidx.work.WorkerParameters);
+}
+# - Glance builds the widgets' ActionCallbacks (prayer toggle, tasbih count and reset).
+-keep class * implements androidx.glance.appwidget.action.ActionCallback { <init>(); }
+
+-keepattributes *Annotation*, InnerClasses
+-dontwarn org.jsoup.**
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-dontwarn edu.umd.cs.findbugs.annotations.Nullable

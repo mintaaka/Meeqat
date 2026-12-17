@@ -1,0 +1,5 @@
+{
+  "source": "Fiqh Jaffaria — Leva Institute, Qum (Srinagar Timetable)",
+  "notes": "Populate 'entries' with date ('MM-dd' or 'yyyy-MM-dd') and 'HH:mm' or 'h:mm a' times. Optional 'sunset' field separates Sunset from 4-degree Jaffari Maghrib.",
+  "entries": []
+}

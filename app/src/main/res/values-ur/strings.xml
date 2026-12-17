@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Meeqat</string>
+    <string name="notif_subtitle_default">میقات • نماز کا وقت</string>
+    <string name="notif_title_default">فجر</string>
+    <string name="notif_body_default">نماز کا وقت ہو گیا ہے</string>
+    <string name="notif_time_default">05:14 AM</string>
+    <string name="widget_prayer_times_name">میقات اوقاتِ نماز (4×2)</string>
+    <string name="widget_celestial_name">میقات چاند اور سورج (2×2)</string>
+    <string name="widget_streak_name">میقات نماز سلسلہ (2×2)</string>
+    <string name="widget_tasbih_name">میقات تسبیح (4×2)</string>
+    <string name="widget_prayer_times_desc">آج کے تمام اوقات۔ نماز پر ٹیپ کر کے اسے ادا شدہ نشان زد کریں۔</string>
+    <string name="widget_celestial_desc">آج رات چاند کی حالت، چاند نکلنے، طلوع اور غروبِ آفتاب کے اوقات۔</string>
+    <string name="widget_streak_desc">آپ کا نماز کا سلسلہ اور آج کی پانچ نمازیں۔</string>
+    <string name="widget_tasbih_desc">ہوم اسکرین سے ذکر گنیں: ہر ٹیپ پر +1۔</string>
+</resources>

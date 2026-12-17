@@ -1,0 +1,9 @@
+# Baseline profile for Meeqat's own code, merged by the Android Gradle plugin with the
+# profiles the AndroidX and Compose libraries ship. On install (Play, or adb with the profile
+# installer) the system compiles these classes and methods ahead of time, so the first
+# launches, tab switches, scrolling and the tasbih ring run compiled code instead of the
+# interpreter: less jank, faster start.
+#
+# The app is small, so every class and method in its package is included.
+HSPLcom/ken/meeqat/**->**(**)**
+Lcom/ken/meeqat/**;

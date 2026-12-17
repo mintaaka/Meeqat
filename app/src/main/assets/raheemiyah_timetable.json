@@ -1,0 +1,5 @@
+{
+  "source": "Meeqat us Salaat — Darul Uloom Raheemiyah, Srinagar",
+  "notes": "Add timetable rows inside 'entries' using 'MM-dd' (annual recurring) or 'yyyy-MM-dd' (year-specific) dates and 'HH:mm' (24-hour) or 'h:mm a' (12-hour) times. 'zawal' is optional. Dates omitted here automatically fall back to Hanafi astronomical calculation with Settings offsets.",
+  "entries": []
+}
